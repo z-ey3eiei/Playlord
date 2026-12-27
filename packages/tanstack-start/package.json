@@ -129,7 +129,7 @@
     "payload": "workspace:*",
     "react": "catalog:",
     "react-dom": "catalog:",
-    "vite": ">=8.0.0"
+    "vite": ">=8.3.7"
   },
   "peerDependencies": {
     "@tanstack/react-router": "^1.170.44",
@@ -140,7 +140,7 @@
     "payload": "workspace:*",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "vite": ">=8.0.0"
+    "vite": ">=8.3.7"
   },
   "peerDependenciesMeta": {
     "@vitejs/plugin-react": {
